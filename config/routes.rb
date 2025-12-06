@@ -5,6 +5,7 @@ Rails.application.routes.draw do
       resource :session, only: [:create, :destroy]
       resources :books
       resources :borrowings, only: [:index, :create, :update]
+      resource :dashboard, only: [:show]
     end
   end
 end
