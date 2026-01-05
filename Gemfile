@@ -51,7 +51,7 @@ group :development, :test do
   gem 'rspec-rails', '~> 6.0'
 end
 
-gem 'bcrypt', '~> 3.1.7'
+gem 'bcrypt', '~> 3.1.21'
 
 gem 'rack-cors', require: 'rack/cors'
 
